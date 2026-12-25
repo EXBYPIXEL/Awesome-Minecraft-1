@@ -91,6 +91,7 @@ Updated and checked 2026. Please contribute to keep this link list accurate and 
 - **[Endstone](https://github.com/EndstoneMC/endstone)** - A Bedrock server software project with plugin-oriented goals.
 - **[LiteLoaderBDS](https://github.com/LiteLDev/LiteLoaderBDS)** - A plugin loader and extension framework for Bedrock Dedicated Server.
 - **[LeviLamina](https://github.com/LiteLDev/LeviLamina)** - A Bedrock Dedicated Server modding and extension project.
+- **[velors](https://github.com/EXBYPIXEL/VeloRS)** - A fast, multithreaded Minecraft Bedrock (MCBE) server software written in Rust, with multi-version clients on one port and a plugin API.
 
 ### Non-Java / Systems-Language Server Implementations
 
